@@ -13,17 +13,29 @@ jobs:
       fail-fast: false
       matrix:
         config:
-          - name: Linux
-            os: ubuntu-20.04
+          - name: linux-x64
+            os: ubuntu-latest
             runtime: linux-x64
+            ext: ~
+          - name: linux-arm64
+            os: ubuntu-latest
+            runtime: linux-arm64
             ext: ~
           - name: Windows
             os: windows-latest
             runtime: win-x64
             ext: ".exe"
-          - name: MacOS
+          - name: windows-arm64
+            os: windows-latest
+            runtime: win-arm64
+            ext: ".exe"
+          - name: macOS-x64
             os: macos-latest
             runtime: osx-x64
+            ext: ~
+          - name: macOS-arm64
+            os: macos-latest
+            runtime: osx-arm64
             ext: ~
 
     env:
