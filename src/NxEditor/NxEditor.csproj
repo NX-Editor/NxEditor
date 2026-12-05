@@ -22,21 +22,21 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="12.0.1" />
+    <PackageReference Include="Avalonia" Version="12.2.1" />
     <PackageReference Include="Avalonia.AvaloniaEdit" Version="12.0.0" />
-    <PackageReference Include="Avalonia.Desktop" Version="12.0.1" />
-    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.0.1" />
-    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.0.1" />
-    <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.1">
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+    <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3">
       <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
       <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
     </PackageReference>
     <PackageReference Include="AvaloniaEdit.TextMate" Version="12.0.0" />
-    <PackageReference Include="Dock.Avalonia" Version="12.0.0.1" />
-    <PackageReference Include="Dock.Avalonia.Themes.Fluent" Version="12.0.0.1" />
+    <PackageReference Include="Dock.Avalonia" Version="12.2.0" />
+    <PackageReference Include="Dock.Avalonia.Themes.Fluent" Version="12.2.0" />
     <PackageReference Include="Dock.Serializer" Version="11.3.0.12" />
-    <PackageReference Include="Optris.Icons.Avalonia" Version="12.0.6" />
-    <PackageReference Include="Optris.Icons.Avalonia.FontAwesome" Version="12.0.6" />
+    <PackageReference Include="Optris.Icons.Avalonia" Version="12.2.1" />
+    <PackageReference Include="Optris.Icons.Avalonia.FontAwesome" Version="12.2.1" />
   </ItemGroup>
 
   <ItemGroup>

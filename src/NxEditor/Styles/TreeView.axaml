@@ -82,10 +82,13 @@
                             Focusable="True"
                             TemplatedControl.IsTemplateFocusTarget="True">
                         <Grid Name="PART_Header"
-                              Margin="{TemplateBinding Level,
-                                                       Mode=OneWay,
-                                                       Converter={StaticResource TreeViewItemLeftMarginConverter}}"
                               ColumnDefinitions="Auto, *">
+                            <Grid.Margin>
+                                <MultiBinding Converter="{x:Static converters:TreeViewItemIndentConverter.Instance}">
+                                    <Binding Path="Level" RelativeSource="{RelativeSource TemplatedParent}" />
+                                    <DynamicResource ResourceKey="TreeViewItemIndent" />
+                                </MultiBinding>
+                            </Grid.Margin>
                             <Panel Name="PART_ExpandCollapseChevronContainer" Margin="{StaticResource TreeViewItemExpandCollapseChevronMargin}">
                                 <ToggleButton Name="PART_ExpandCollapseChevron"
                                               Focusable="False"
